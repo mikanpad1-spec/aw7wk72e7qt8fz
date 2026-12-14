@@ -448,9 +448,9 @@ function renderSearch(){
 (function(){var seen={};EV.forEach(function(ev){var f=catOf(ev);if(seen[f])return;seen[f]=1;var o=el("option","",f);o.value=f;$("fmt").appendChild(o)})})();
 $("fmt").addEventListener("change",function(){fmt=this.value;renderSearch();renderSel();renderMonth();renderAll()});
 var IMG={},_curEv=null;
-var IMG_VER="20261214";
-var IMG_COUNT={31:2,0:2,5:2,6:2,8:2,9:4,10:5,11:3,12:6,13:4,14:3,15:6,16:5,17:6,18:4,19:6,20:7,21:3,22:5,23:5,24:4,25:3,26:5,27:5,28:4,29:4,30:2};
-var IMG_FILE={31:6,0:1,5:1,19:1,20:1,21:1,6:2,8:2,15:2,17:2,12:3,13:3,16:3,10:4,22:4,23:4,24:4,25:4,9:5,11:5,14:5,18:5,26:5,27:5,28:6,29:6,30:6};
+var IMG_VER="202612141";
+var IMG_COUNT={31:6,0:2,5:2,6:2,8:2,9:4,10:5,11:3,12:6,13:4,14:3,15:6,16:5,17:6,18:4,19:6,20:7,21:3,22:5,23:5,24:4,25:3,26:5,27:5,28:4,29:4,30:2};
+var IMG_FILE={31:7,0:1,5:1,19:1,20:1,21:1,6:2,8:2,15:2,17:2,12:3,13:3,16:3,10:4,22:4,23:4,24:4,25:4,9:5,11:5,14:5,18:5,26:5,27:5,28:6,29:6,30:6};
 function loadOneIMG(n,tries){
   return new Promise(function(res){
     var s=document.createElement("script");
